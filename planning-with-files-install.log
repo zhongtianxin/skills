@@ -1,0 +1,13 @@
+Attempted to install https://github.com/OthmanAdi/planning-with-files.
+
+Command:
+  git clone https://github.com/OthmanAdi/planning-with-files planning-with-files
+
+Result:
+  fatal: unable to access 'https://github.com/OthmanAdi/planning-with-files/': CONNECT tunnel failed, response 403
+
+Command:
+  git clone https://ghproxy.com/https://github.com/OthmanAdi/planning-with-files planning-with-files
+
+Result:
+  fatal: unable to access 'https://ghproxy.com/https://github.com/OthmanAdi/planning-with-files/': CONNECT tunnel failed, response 403
